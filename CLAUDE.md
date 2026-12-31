@@ -13,7 +13,7 @@ Prerequisites: Node.js ≥ 20 (required by `zola-bin`).
 
 Zola version: `zola-bin@^1.0.0` pins Zola **0.19.2**. Do not bump to `zola-bin@2.x` (Zola 0.21/0.22) without migrating `config.toml` — 0.22 renamed the `[markdown]` keys `highlight_code`/`highlight_theme` to a `highlighting` table and now rejects unknown fields. CI's deploy action (`shalzz/zola-deploy-action@v0.19.2`) runs the same Zola; keep the two in step, since Zola 0.16's Sass compiler fails on CSS `min()`/`clamp()` that mix units (`rem` with `vw`/`cqi`).
 
-This file lives at the repo root. `AGENTS.md`, its sibling, is a copy for non-Claude agents — keep both in sync when editing either. Claude-specific config sits one level down in `.claude/`: `settings.local.json` (permissions) and `skills/` (e.g. `.claude/skills/commit/SKILL.md`).
+This file lives at the repo root. `AGENTS.md`, its sibling, is a copy for non-Claude agents — keep both in sync when editing either. Claude-specific config sits one level down in `.claude/`: `settings.local.json` (permissions) and `skills/` (e.g. `.claude/skills/commit-and-push/SKILL.md`).
 
 ## Architecture
 
@@ -74,5 +74,5 @@ SCSS in `sass/` compiled by Zola (`compile_sass = true`). Every top-level (non-u
 
 ## Conventions
 
-- Commit subjects are short and imperative ("Improve SEO", "Add tags to RabbitHole"); commits carry no `Co-Authored-By` trailer. See `.claude/skills/commit/SKILL.md`.
+- Commit subjects start with an emoji and type — `📝 DOC:`, `💻 DEV:` or `🚀 DevOps:` — followed by a short imperative message ("💻 DEV: Improve SEO"); commits carry no `Co-Authored-By` trailer and are pushed right after committing. See `.claude/skills/commit-and-push/SKILL.md`.
 - `content/README-example-prompt-create-imgs.md` holds the prompt template used to generate blog cover images.

@@ -74,5 +74,5 @@ SCSS in `sass/` compiled by Zola (`compile_sass = true`). Every top-level (non-u
 
 ## Conventions
 
-- Commit subjects are short and imperative ("Improve SEO", "Add tags to RabbitHole"); commits carry no `Co-Authored-By` trailer. See `.claude/skills/commit/SKILL.md`.
+- Commit subjects start with an emoji and type — `📝 DOC:`, `💻 DEV:` or `🚀 DevOps:` — followed by a short imperative message ("💻 DEV: Improve SEO"); commits carry no `Co-Authored-By` trailer and are pushed right after committing. See `.claude/skills/commit-and-push/SKILL.md`.
 - `content/README-example-prompt-create-imgs.md` holds the prompt template used to generate blog cover images.
