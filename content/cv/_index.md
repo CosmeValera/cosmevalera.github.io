@@ -182,10 +182,10 @@ name = "English"
 level = "C1 (Cambridge)"
 
 [[extra.languages]]
-name = "French"
-level = "B1"
-
-[[extra.languages]]
 name = "Italian"
 level = "B2"
+
+[[extra.languages]]
+name = "French"
+level = "B1"
 +++
